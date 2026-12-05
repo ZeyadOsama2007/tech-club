@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact - Tech Club</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact">
+<header class="site-header" id="site-header"></header>
+<main>
+  <div class="container page-head">
+    <h1>Contact Us</h1>
+    <p>Questions, ideas or feedback? Send us a message.</p>
+  </div>
+  <section class="container section">
+    <form class="form-box" id="contact-form" novalidate>
+        <div class="field">
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="name"  required>
+          <div class="error-msg"></div>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email"  required>
+          <div class="error-msg"></div>
+        </div>
+        <div class="field">
+          <label for="subject">Subject</label>
+          <select id="subject" name="subject" required>
+            <option value="">Choose a subject</option>
+            <option>Question about an event</option><option>Join a committee</option><option>Suggestion</option><option>Other</option>
+          </select>
+          <div class="error-msg"></div>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" required></textarea>
+          <div class="error-msg"></div>
+        </div>
+        <button class="btn" type="submit">Send message</button>
+    </form>
+    <div class="success-box hidden" id="success" tabindex="-1" role="status">
+      <h2>Message sent</h2>
+      <p>Thank you for contacting us. The club committee will reply to your email soon.</p><br>
+      <a class="btn small" href="index.html">Back to home</a>
+    </div>
+  </section>
+</main>
+<footer class="site-footer" id="site-footer"></footer>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

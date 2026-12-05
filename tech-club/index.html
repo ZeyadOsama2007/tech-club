@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home - Tech Club</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+<header class="site-header" id="site-header"></header>
+<main>
+  <section class="container hero">
+    <h1>Build, learn and ship together.</h1>
+    <p>Tech Club is a student community for anyone who likes technology. Join our workshops, talks and competitions and learn by making real things.</p>
+    <div class="actions">
+      <a class="btn" href="events.html">See upcoming events</a>
+      <a class="btn outline" href="register.html">Register now</a>
+    </div>
+  </section>
+  <section class="container section">
+    <div class="grid cols-3">
+      <div class="stat"><strong id="stat-members">0</strong>Members</div>
+      <div class="stat"><strong id="stat-events">0</strong>Upcoming events</div>
+      <div class="stat"><strong id="stat-news">0</strong>News stories</div>
+    </div>
+  </section>
+  <section class="container section">
+    <h2>Upcoming Events</h2>
+    <p class="sub">Join us in our upcoming activities.</p>
+    <div class="grid cols-3" id="home-events"></div>
+  </section>
+  <section class="container section">
+    <h2>Latest News</h2>
+    <p class="sub">What the club has been doing.</p>
+    <div class="grid cols-3" id="home-news"></div>
+  </section>
+</main>
+<footer class="site-footer" id="site-footer"></footer>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

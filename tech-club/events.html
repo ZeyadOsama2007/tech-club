@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Events - Tech Club</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="events">
+<header class="site-header" id="site-header"></header>
+<main>
+  <div class="container page-head">
+    <h1>Upcoming Events</h1>
+    <p>Join us in our upcoming activities.</p>
+  </div>
+  <section class="container section">
+    <div class="toolbar">
+      <input type="search" id="event-search" placeholder="Search by event name or location" aria-label="Search events">
+      <select id="event-category" aria-label="Filter by category"><option value="all">All categories</option></select>
+    </div>
+    <div class="grid cols-2" id="events-list"></div>
+  </section>
+</main>
+<footer class="site-footer" id="site-footer"></footer>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

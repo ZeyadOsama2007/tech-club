@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Register - Tech Club</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="register">
+<header class="site-header" id="site-header"></header>
+<main>
+  <div class="container page-head">
+    <h1>Event Registration</h1>
+    <p>Reserve your seat in an upcoming event.</p>
+  </div>
+  <section class="container section">
+    <form class="form-box" id="register-form" novalidate>
+        <div class="field">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name"  required>
+          <div class="error-msg"></div>
+        </div>
+        <div class="field">
+          <label for="studentId">Student ID (7 digits)</label>
+          <input type="text" id="studentId" name="studentId" inputmode="numeric" maxlength="7" required>
+          <div class="error-msg"></div>
+        </div>
+        <div class="field">
+          <label for="email">University email</label>
+          <input type="email" id="email" name="email"  required>
+          <div class="error-msg"></div>
+        </div>
+        <div class="field">
+          <label for="phone">Mobile number</label>
+          <input type="tel" id="phone" name="phone" placeholder="01012345678" required>
+          <div class="error-msg"></div>
+        </div>
+        <div class="field">
+          <label for="year">Academic level</label>
+          <select id="year" name="year" required>
+            <option value="">Choose your level</option>
+            <option>First level</option><option>Second level</option><option>Third level</option><option>Fourth level</option>
+          </select>
+          <div class="error-msg"></div>
+        </div>
+        <div class="field">
+          <label for="event">Event</label>
+          <select id="event" name="event" required><option value="">Choose an event</option></select>
+          <div class="error-msg"></div>
+        </div>
+        <div class="field">
+          <div class="check">
+            <input type="checkbox" id="agree" name="agree" required>
+            <label for="agree">I will attend the event and follow the club rules.</label>
+          </div>
+          <div class="error-msg"></div>
+        </div>
+        <button class="btn" type="submit">Register</button>
+    </form>
+    <div class="success-box hidden" id="success" tabindex="-1" role="status">
+      <h2>Registration successful</h2>
+      <p id="success-text"></p><br>
+      <button class="btn small" id="register-another" type="button">Register for another event</button>
+      <a class="btn small outline" href="events.html">Back to events</a>
+    </div>
+  </section>
+</main>
+<footer class="site-footer" id="site-footer"></footer>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
