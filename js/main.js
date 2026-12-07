@@ -33,8 +33,9 @@ function renderLayout() {
       <ul class="nav-links" id="nav-links">${links}</ul>
     </div>`;
 
-  document.getElementById("site-footer").innerHTML =
-    `<p>&copy; 2026 Tech Club<small>Borg El Arab Technological University · Web Development </p>`;
+  document.getElementById("site-footer").innerHTML = `
+    <p>&copy; 2026 Tech Club</p>
+    <p class="footer-sub">Borg El Arab Technological University · Web Development</p>`;
    
   const toggle = document.getElementById("nav-toggle");
   const menu = document.getElementById("nav-links");
