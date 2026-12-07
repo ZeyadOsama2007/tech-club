@@ -34,8 +34,9 @@ function renderLayout() {
     </div>`;
 
   document.getElementById("site-footer").innerHTML =
-    `<p>&copy; 2026 Tech Club</p>`;
-
+    `<p>&copy; 2026 Tech Club </p>`;
+`<p>&copy; Borg El Arab Technological University · Web Development </p>`;
+   
   const toggle = document.getElementById("nav-toggle");
   const menu = document.getElementById("nav-links");
   toggle.addEventListener("click", () => {
