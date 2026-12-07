@@ -140,7 +140,7 @@ details p { margin-top: 10px; color: var(--teal-mid); }
 /* ---------- Footer ---------- */
 .site-footer { background: var(--teal-dark); color: var(--bg); text-align: center; padding: 16px 20px; margin-top: 40px; }
 .site-footer a { color: var(--sand); }
-.footer-sub { color: var(--sand); font-size: .9rem; }
+.site-footer-sub { color: var(--sand); font-size: .9rem; }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 900px) {
