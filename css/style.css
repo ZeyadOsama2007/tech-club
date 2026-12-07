@@ -140,7 +140,23 @@ details p { margin-top: 10px; color: var(--teal-mid); }
 /* ---------- Footer ---------- */
 .site-footer { background: var(--teal-dark); color: var(--bg); text-align: center; padding: 16px 20px; margin-top: 40px; }
 .site-footer a { color: var(--sand); }
-.site-footer-sub { color: var(--sand); font-size: .9rem; }
+#site-footer {
+    text-align: center;
+}
+
+#site-footer .footer-main {
+    display: block;
+    margin: 0 0 6px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+#site-footer .footer-sub {
+    display: block;
+    margin: 0;
+    font-size: 13px;
+    opacity: 0.8;
+}
 
 /* ---------- Responsive ---------- */
 @media (max-width: 900px) {
